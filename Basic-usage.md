@@ -1,5 +1,3 @@
-Welcome to the ChimpStackr wiki!
-# Basic usage
 Stacking images is very simple and requires only a few steps:
 ## Add source images
 There are two ways to add images:
